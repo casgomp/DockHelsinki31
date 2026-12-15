@@ -1,4 +1,10 @@
 services:
+  dockhelsinki31: #express
+    image: casgomp/dockhelsinki31
+    container_name: dockerhelsinki31
+    ports:
+      - 8080:8080
+
   watchtower:
     image: nickfedor/watchtower
     environment:
